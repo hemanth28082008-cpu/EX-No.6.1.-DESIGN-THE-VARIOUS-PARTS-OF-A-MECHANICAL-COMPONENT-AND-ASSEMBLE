@@ -1,6 +1,6 @@
 # EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
-## DATE:
+## DATE:24/11/2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -25,44 +25,53 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+1.Open Autodesk Fusion 360 and create a new design.
+2.Set the document units to millimetres (mm).
+3.Select Create Sketch and choose the XY plane.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+<img width="1018" height="667" alt="Screenshot 2026-12-07 153944" src="https://github.com/user-attachments/assets/04ee7089-29a6-490b-9513-ee9068b0ca77" />
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+4.Draw the base plate using the Line and Circle tools according to the given design.
+5.Finish the sketch and use the Extrude command to provide thickness to the base plate.
+6.Create circular profiles for the two gears and use the Extrude command to form the gear bodies.
+7.Draw the required circular holes on the base plate for mounting the gears and connecting links.
+8.Select the required faces and profiles of the base plate and gear components.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+<img width="746" height="390" alt="Screenshot 2026-12-07 184321" src="https://github.com/user-attachments/assets/07d5e997-3140-4ea3-8606-292ad250a689" />
 
-## INPUT: 
 
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
 
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
+9.Use the Extrude Cut option wherever necessary to create the required holes and slots.
+10.Draw the connecting links using the Line and Rectangle tools between the required pivot points.
+11.Use the Extrude command to provide thickness to the connecting links.
+12.Create the remaining connecting arms using the same sketching and extrusion procedure.
+13.Add circular holes at the ends of the connecting links for joining them with bolts or pins.
+14.Arrange the connecting links between the gears and the supporting arms.
+15.Assemble the gears and connecting links in their respective positions using the Assemble tools.
+16.Add the required joints to connect the different components.
 
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
 
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
+<img width="435" height="615" alt="Screenshot 2026-12-07 181831" src="https://github.com/user-attachments/assets/3bd1059c-594b-43ba-8adb-b20cec865e7c" />
 
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
+
+<img width="831" height="515" alt="Screenshot 2026-12-07 181839" src="https://github.com/user-attachments/assets/078c85a5-7408-4489-aa1b-e86d1274d01f" />
+
+17.Check the alignment of the gears and connecting links.
+
+
+<img width="352" height="222" alt="Screenshot 2026-12-07 184331" src="https://github.com/user-attachments/assets/d495b17b-f734-4951-a34e-4e9122bcfbcb" />
+
+18.Apply the required appearance or material to the completed model.
+19.Save the final 3D model using Ctrl + S.
+
+<img width="760" height="506" alt="Screenshot 2026-12-07 184413" src="https://github.com/user-attachments/assets/243be9d4-c828-49f9-ad84-67266ef50865" />
 
 ## OUTPUT:
+
+<img width="1082" height="775" alt="Screenshot 2026-12-07 191716" src="https://github.com/user-attachments/assets/5f19faf2-99af-4b19-9863-b57de9d32eac" />
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
